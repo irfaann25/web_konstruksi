@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Proyek | Prestige Luxury Construction</title>
+  <meta name="description"
+    content="Portofolio Mahakarya Proyek Konstruksi Spesialis Residential & Commercial Mewah di Sulawesi Tengah oleh Prestige Luxury Construction.">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="shortcut icon" href="assets/images/logo.png" type="image/jpeg">
+</head>
+
+<body>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-link">
+        <img src="assets/images/logo.png" alt="Prestige Luxury Construction Logo" class="brand-logo-img">
+        <div class="brand-text">
+          <span class="brand-title">OZORA <span>GROUP</span></span>
+          <span class="brand-tagline">Renovasi & Bangun Baru</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="about.html" class="nav-link">Tentang</a>
+        <a href="project.html" class="nav-link active">Proyek</a>
+        <a href="people.html" class="nav-link">Tim</a>
+        <a href="client.html" class="nav-link">Klien</a>
+        <a href="contact.html" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-cta-btn">
+        <a href="contact.html" class="btn btn-gold btn-sm">
+          <span>Konsultasi</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <button class="hamburger-btn" id="hamburgerBtn" aria-label="Buka Menu Navigasi">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay & Menu -->
+  <div class="mobile-drawer-overlay" id="mobileDrawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer">
+    <div>
+      <div style="margin-bottom: 2rem;">
+        <img src="assets/images/logo.jpg" alt="Prestige Luxury Construction"
+          style="height: 50px; margin-bottom: 0.5rem;">
+        <h4 style="font-size: 1.1rem; color: #FFF;">PRESTIGE <span style="color: var(--gold-primary);">LUXURY</span>
+        </h4>
+        <p style="font-size: 0.75rem; color: var(--gold-light);">BUILDING A BETTER TOMORROW</p>
+      </div>
+
+      <nav class="mobile-nav-links">
+        <a href="index.html" class="mobile-nav-link">Beranda <i class="fas fa-chevron-right"></i></a>
+        <a href="about.html" class="mobile-nav-link">Tentang <i class="fas fa-chevron-right"></i></a>
+        <a href="project.html" class="mobile-nav-link active">Proyek <i class="fas fa-chevron-right"></i></a>
+        <a href="people.html" class="mobile-nav-link">Tim <i class="fas fa-chevron-right"></i></a>
+        <a href="client.html" class="mobile-nav-link">Klien <i class="fas fa-chevron-right"></i></a>
+        <a href="contact.html" class="mobile-nav-link">Kontak <i class="fas fa-chevron-right"></i></a>
+      </nav>
+    </div>
+
+    <div class="mobile-drawer-footer">
+      <a href="https://wa.me/6282296697720?text=Halo%20Prestige%20Luxury%20Construction,%20saya%20ingin%20berkonsultasi%20mengenai%20proyek"
+        target="_blank" class="btn btn-gold" style="width: 100%;">
+        <i class="fab fa-whatsapp"></i> Chat WhatsApp
+      </a>
+      <p style="font-size: 0.75rem; text-align: center; color: var(--silver-muted);">
+        &copy; 2026 Prestige Luxury Construction.
+      </p>
+    </div>
+  </aside>
+
+  <!-- ================= PAGE BANNER ================= -->
+  <section class="page-banner">
+    <div class="page-banner-bg"
+      style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80');">
+    </div>
+    <div class="page-banner-overlay"></div>
+    <div class="container page-banner-content">
+      <div class="section-tag" style="justify-content: center;">Portofolio Mahakarya</div>
+      <h1 class="page-banner-title">Galeri <span class="gold-text">Proyek Eksklusif</span></h1>
+      <div class="breadcrumbs">
+        <a href="index.html">Beranda</a>
+        <i class="fas fa-chevron-right"></i>
+        <span>Proyek Kami</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS GALLERY SECTION ================= -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-header text-center">
+        <p class="section-subtitle">
+          Klik pada setiap kartu proyek untuk membuka spesifikasi teknis, lingkup pekerjaan, dan detail arsitektur
+          lengkap.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">Semua Proyek (6)</button>
+        <button class="filter-btn" data-filter="residential">Residential (4)</button>
+        <button class="filter-btn" data-filter="commercial">Commercial (2)</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+
+        <!-- Project 1: Residential -->
+        <div class="project-card" data-category="residential" data-modal="true"
+          data-title="The Crown Bayfront Mansion" data-category-label="Residential"
+          data-location="Talise, Teluk Palu, Sulawesi Tengah" data-area="1,450 m²" data-year="2025"
+          data-scope="Full Architecture & Earthquake-Resistant Civil Construction"
+          data-img="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+          data-desc=" ">
+          <div class="project-thumb">
+            <span class="project-badge">Residential</span>
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80"
+              alt="The Crown Bayfront Mansion">
+            <div class="project-overlay">
+              <span class="project-location"><i class="fas fa-map-marker-alt"></i> Talise, Teluk Palu</span>
+              <h4 class="project-title">The Crown Bayfront Mansion</h4>
+              <div class="project-meta">
+                <span>Luas: 1,450 m²</span>
+                <span class="project-view-btn">Detail <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Residential -->
+        <div class="project-card" data-category="residential" data-modal="true" data-title="Villa Solitaire Tanjung Karang"
+          data-category-label="Residential" data-location="Tanjung Karang, Donggala, Sulawesi Tengah" data-area="1,850 m²" data-year="2024"
+          data-scope="Architecture, Cantilever Civil & Coastal Landscape"
+          data-img="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1200&q=80"
+          data-desc="Resor hunian privat bertengger di pesisir Tanjung Karang Donggala dengan pemandangan laut Selat Makassar 180 derajat. Menggunakan struktur beton tahan korosi air laut, kayu ulin, dan desain infinity pool tanpa batas.">
+          <div class="project-thumb">
+            <span class="project-badge">Residential</span>
+            <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80"
+              alt="Villa Solitaire Tanjung Karang">
+            <div class="project-overlay">
+              <span class="project-location"><i class="fas fa-map-marker-alt"></i> Tanjung Karang, Donggala</span>
+              <h4 class="project-title">Villa Solitaire Tanjung Karang</h4>
+              <div class="project-meta">
+                <span>Luas: 1,850 m²</span>
+                <span class="project-view-btn">Detail <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Residential -->
+        <div class="project-card" data-category="residential" data-modal="true" data-title="The Duyu Hilltop Manor"
+          data-category-label="Residential" data-location="Perbukitan Duyu, Palu Barat" data-area="1,100 m²" data-year="2024"
+          data-scope="Hillside Civil Engineering, Bored Pile & Structural Glass"
+          data-img="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+          data-desc="Manor kontemporer di ketinggian perbukitan Palu Barat dengan bukaan kaca raksasa panorama kota Palu, pondasi bored pile teruji gempa, dan sistem pencahayaan fasad artistik.">
+          <div class="project-thumb">
+            <span class="project-badge">Residential</span>
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+              alt="The Duyu Hilltop Manor">
+            <div class="project-overlay">
+              <span class="project-location"><i class="fas fa-map-marker-alt"></i> Duyu, Palu Barat</span>
+              <h4 class="project-title">The Duyu Hilltop Manor</h4>
+              <div class="project-meta">
+                <span>Luas: 1,100 m²</span>
+                <span class="project-view-btn">Detail <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Residential -->
+        <div class="project-card" data-category="residential" data-modal="true" data-title="CitraLand Royal Residence"
+          data-category-label="Residential" data-location="CitraLand Palu, Sulawesi Tengah" data-area="820 m²" data-year="2025"
+          data-scope="Turnkey Luxury Residential Design & Build"
+          data-img="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+          data-desc="Hunian modern minimalis dua lantai di kawasan prestisius CitraLand Palu dengan fasad travertine, taman tropis privat, serta sistem struktur beton bertulang berstandar ketahanan gempa tinggi.">
+          <div class="project-thumb">
+            <span class="project-badge">Residential</span>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80"
+              alt="CitraLand Royal Residence">
+            <div class="project-overlay">
+              <span class="project-location"><i class="fas fa-map-marker-alt"></i> CitraLand Palu, Sulteng</span>
+              <h4 class="project-title">CitraLand Royal Residence</h4>
+              <div class="project-meta">
+                <span>Luas: 820 m²</span>
+                <span class="project-view-btn">Detail <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Commercial -->
+        <div class="project-card" data-category="commercial" data-modal="true"
+          data-title="Central Celebes Corporate Tower" data-category-label="Commercial"
+          data-location="Jl. Sam Ratulangi, Kota Palu" data-area="8,200 m²" data-year="2024"
+          data-scope="High-Rise Structural & Seismic Engineering"
+          data-img="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+          data-desc="Pusat perkantoran korporat modern bersertifikasi Green Building dan sistem ketahanan seismik terdepan dengan fasad kaca double-glazed reflektif hemat energi, smart elevator system, dan lobi marmer setinggi 12 meter.">
+          <div class="project-thumb">
+            <span class="project-badge">Commercial</span>
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+              alt="Central Celebes Corporate Tower">
+            <div class="project-overlay">
+              <span class="project-location"><i class="fas fa-map-marker-alt"></i> Jl. Sam Ratulangi, Kota Palu</span>
+              <h4 class="project-title">Central Celebes Corporate Tower</h4>
+              <div class="project-meta">
+                <span>Luas: 8,200 m²</span>
+                <span class="project-view-btn">Detail <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6: Commercial -->
+        <div class="project-card" data-category="commercial" data-modal="true" data-title="The Silae Oceanfront Boutique Resort"
+          data-category-label="Commercial" data-location="Jl. Malonda, Silae, Kota Palu" data-area="5,600 m²" data-year="2025"
+          data-scope="Turnkey Hospitality Construction & Ballroom"
+          data-img="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+          data-desc="Hotel butik bintang lima berkapasitas 65 suite mewah, sky lounge, dan grand ballroom berarsitektur tropis modern ramah lingkungan menghadap panorama perairan Teluk Palu.">
+          <div class="project-thumb">
+            <span class="project-badge">Commercial</span>
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
+              alt="The Silae Oceanfront Boutique Resort">
+            <div class="project-overlay">
+              <span class="project-location"><i class="fas fa-map-marker-alt"></i> Silae, Kota Palu</span>
+              <h4 class="project-title">The Silae Oceanfront Resort</h4>
+              <div class="project-meta">
+                <span>Luas: 5,600 m²</span>
+                <span class="project-view-btn">Detail <i class="fas fa-arrow-right"></i></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECT DETAIL MODAL ================= -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-container">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Tutup Detail Proyek">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-img-wrap">
+        <img src="" alt="" id="modalImg">
+      </div>
+      <div class="modal-body">
+        <div class="modal-category-tag" id="modalCategory">Residential</div>
+        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+
+        <div class="modal-specs-grid">
+          <div class="spec-box">
+            <h6>Lokasi</h6>
+            <p id="modalLocation">Kota Palu, Sulawesi Tengah</p>
+          </div>
+          <div class="spec-box">
+            <h6>Luas Bangunan</h6>
+            <p id="modalArea">1,200 m²</p>
+          </div>
+          <div class="spec-box">
+            <h6>Tahun Selesai</h6>
+            <p id="modalYear">2025</p>
+          </div>
+          <div class="spec-box">
+            <h6>Lingkup Kerja</h6>
+            <p id="modalScope">Architecture & Build</p>
+          </div>
+        </div>
+
+        <p class="modal-description" id="modalDesc">
+          Deskripsi proyek konstruksi lengkap.
+        </p>
+
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <a href="contact.html" class="btn btn-gold btn-sm">
+            <span>Konsultasi Proyek Serupa</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/images/logo.png" alt="Prestige Luxury Construction" class="footer-brand-logo">
+          <p class="footer-about-text">
+            <strong>OZORA GROUP</strong> adalah kontraktor berpengalaman di
+            bidang konstruksi. Kami mendedikasikan keahlian teknik sipil dan seni arsitektur untuk menciptakan karya sesuai kebutuhan anda.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social-link" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="footer-social-link" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="footer-social-link" title="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="https://wa.me/6282296697720" target="_blank" class="footer-social-link" title="WhatsApp"><i
+                class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigasi Halaman</h4>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href="index.html"><i class="fas fa-chevron-right"></i> Beranda</a></li>
+            <li class="footer-link-item"><a href="about.html"><i class="fas fa-chevron-right"></i> Tentang Kami</a></li>
+            <li class="footer-link-item"><a href="project.html"><i class="fas fa-chevron-right"></i> Proyek & Galeri</a>
+            </li>
+            <li class="footer-link-item"><a href="people.html"><i class="fas fa-chevron-right"></i> Tim & Manajemen</a>
+            </li>
+            <li class="footer-link-item"><a href="client.html"><i class="fas fa-chevron-right"></i> Klien</a></li>
+            <li class="footer-link-item"><a href="contact.html"><i class="fas fa-chevron-right"></i> Hubungi Kami</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Layanan Utama</h4>
+          <ul class="footer-links-list">
+            <li class="footer-link-item"><a href=""><i class="fas fa-chevron-right"></i> Custom Residence</a></li>
+            <li class="footer-link-item"><a href=""><i class="fas fa-chevron-right"></i> Renovasi & Perkuatan Struktur</a></li>
+            <li class="footer-link-item"><a href=""><i class="fas fa-chevron-right"></i> Boutique Estates</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Our Office</h4>
+          <div class="footer-contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Perumahan Palu Green View Blok C No.20, Kel. Tondo, Kec. Mantikulore, Kota Palu, Sulawesi Tengah</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <span>+62 821-4832-6869</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>sementara</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fas fa-clock"></i>
+            <span>Senin - Sabtu: 08:30 - 17:00 WITA</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2026 OZORA GROUP. Hak Cipta Dilindungi Undang-Undang. Building a Better Tomorrow.
+        </p>
+        <div class="footer-legal-links">
+          <a href="#">Kebijakan Privasi</a>
+          <a href="#">Syarat & Ketentuan</a>
+          <a href="#">Sertifikasi SHE & Mutu</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+ <a href="https://wa.me/6282148326869?text=Halo%20OZORA%20GROUP,%20saya%20tertarik%20untuk%20konsultasi%20proyek%20konstruksi."
+    target="_blank" class="floating-wa-btn" aria-label="Hubungi via WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
